@@ -21,7 +21,7 @@ OG  should not be confused with the gravity after boiling or after mashing. The 
 
 ### Mash efficiency. 
 
-Due to brewing process, like grain crush for example,  the mash efficiency will differ. This parameter is needed to be able to hit the expected gravity.
+Due to brewing process differences, like grain crush for example,  the mash efficiency will differ. This parameter is needed to be able to hit the expected gravity.
 
 There are two ways to set this value. First and most straight forward is just brew a recipe designed in Grainsim. After mash take a reading of the volume (pre-boil volume) and gravity (pre-boil gravity). Note these values down and provide them to Grainsim. Use Mash efficiency under Settings meny. 
 
